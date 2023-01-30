@@ -1,4 +1,5 @@
-This section will include 
+This section will include
+* Getting access
 * Prototypes demonstrated (loose, performance test, new IA)
 * Creating new pages
 * Creating new sections
