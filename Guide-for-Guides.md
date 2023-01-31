@@ -2,11 +2,11 @@
 
 ## Guides content vision statement
 
-Long version
+**Long version**
 
 “Our Guides equip government staff with tools and practices to improve public services. They affirm experiences, build confidence, and empower staff to deliver better technology.”
 
-Short version
+**Short version**
 
 “Our Guides equip staff with tools and practices to improve government technology.”
 
