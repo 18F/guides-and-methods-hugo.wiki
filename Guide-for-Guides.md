@@ -10,6 +10,10 @@
 
 “Our Guides equip staff with tools and practices to improve government technology.”
 
+## Guides design principles
+
+[forthcoming]
+
 # Who is responsible for what
 
 The Guides ecosystem will be led by the Guides team, who will be responsible for identifying gaps and redundancies in the Guides. 
