@@ -15,6 +15,7 @@
 These principles are intended to help the 18F Guides + Methods team, product owners, and content contributors make design, content, and development decisions. Reviewing these should help you get started.
 
 **Reflect 18F**
+
 The 18F Guides + Methods are how 18F shows up in the world — an opportunity to practice what we coach in terms of the processes we use, the content we share, and implementation approaches we choose. They must be a reflection of our values and the current state of our practices. 
 
 How we do this: 
@@ -27,6 +28,7 @@ Ask yourself:
 - Do you feel confident when sharing the guides?
 
 **Keep it current**
+
 The 18F Guides + Methods must be kept up to date. Visitors should feel confident that what is in the 18F Guides + Methods reflects the current state of 18F’s practices and organizational learnings — including how we’re incorporating emerging practices. 
 
 How we do this: 
@@ -41,6 +43,7 @@ Ask yourself:
 - Does this technology choice or process make it easier to make updates?
 
 **Prioritize the practical**
+
 18F puts the theory of technology best practices into action in government, so the 18F Guides + Methods should lead with the how and back that up with the why. After reading, visitors should clearly understand how to implement our practices.
 
 How we do this: 
@@ -54,6 +57,7 @@ Ask yourself:
 - Is it easy to identify what information is intended to be applied rather than simply provided as background?
 
 **Focus on new 18F colleagues** 
+
 By designing and writing for teammates joining 18F, we can serve the needs of our many audiences, including our partners, the broader civic tech community, and existing 18F staff, possibly those learning about other disciplines or emerging practices. Visitors should feel welcomed into a community of people trying to build great technology in government. 
 
 How we do this: 
@@ -66,6 +70,7 @@ Ask yourself:
 - What context is needed in order to make sense of this information? 
 
 **Underscore government context**
+
 Government-specific information and examples set the 18F Guides + Methods apart and build trust with our partners. Some visitors will use the Guides specifically to understand how our work practices are affected by our government environment, and all visitors should be able to understand how and why we have adapted them.
  
 How we do this: 
