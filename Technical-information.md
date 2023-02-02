@@ -10,6 +10,7 @@ This is an outline of the technical sections:
 * How the navigation works
 * Running accessibility checks
 * Roadmap to production
+* CMS Research
 
 # Getting Access
 
