@@ -11,5 +11,7 @@ Most recently, the team has been:
 
 ## Team alumni
 * Amanda Costello — content strategist
+* Elyse Voegeli — user researcher / designer 
 * Erica Vosseller — account manager
 * Malaika Carpenter — content strategist
+* Ryan Johnson — content strategist
