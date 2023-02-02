@@ -1,3 +1,12 @@
 # What's the plan? 
 
-To be determined, pending 18F leadership decisions. More to come.
+To be determined, pending 18F leadership decisions. This team's work officially ends February 3, 2023. More to come (we hope).
+
+##  Our recommendations
+
+1. Assigned ongoing staffing (with an emphasis on continuity)
+1. Empowered 18F ownership with a chapter-supported process (so chapters and account managers can operationalize the updating of content)
+1. Combined infrastructure (for security, ease of maintenance, and many other reasons)
+
+Briefly:
+**Dedicate** the Guides & Methods team as **ongoing staff** (more persistent than projects) to build a combined CMS, tech stack, information architecture, content, and governance / process. Create and connect a new **triple loop learning process** with the help of account managers and supervisors to integrate what we learn, how we change, and our strategic shifts into **our most-public offerings**.
