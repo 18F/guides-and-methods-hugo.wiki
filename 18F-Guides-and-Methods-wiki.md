@@ -2,12 +2,14 @@
 We're using this to document our work to centralize the 18F Guides + Methods. The primary audience for the wiki is new and current 18F team members working on the Guides + Methods. 18F folks working on this might also want to check out [this Welcome new 18F Guides teammate doc (18F only)](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#heading=h.jg4z5dw31r92) that explains a bit more about this team and how we're managing centralization work.
 
 # Problem statement
-
-
-# Background
 The 18F Guides and Methods are important foundation documentation and are used across government and beyond.
 
-Some of these documents have become outdated over time or otherwise need a revamp. They’re often supported unevenly, by TTS guilds or 18F chapters as people have time available rather than with ongoing steady and resourced support. Most need an assessment of how people use them today and what improvements would be most effective in the near-term, as well as recommendations for what metrics will help them improve on an ongoing basis. The guides are currently maintained in discrete repositories; this investigation is also an opportunity to identify maintenance efficiencies.
+Some of them have become outdated over time or otherwise need a revamp. They’re often supported unevenly, by TTS guilds or 18F chapters as people have time available rather than with ongoing steady and resourced support. Most need an assessment of how people use them today and what improvements would be most effective in the near-term, as well as recommendations for what metrics will help them improve on an ongoing basis. The guides are currently maintained in discrete repositories; this investigation is also an opportunity to identify maintenance efficiencies.
+
+# Background
+The Guides + Methods launched in 2015 in a very different configuration: at that time, the list included Accessibility, Analytics, Agile, APIs, Automated Testing, Before You Ship, Content, Design Methods, Federalist Content Guide, Frontend, Grouplets, the Guides Template ,Inter-Agency Agreements with 18F, Joining 18F!, and Open Source. Today, they include 18F Visual Identity/Brand, Accessibility, Agile, Content, De-risking (Acquisition), Engineering Practices, Engineering Hiring, Methods, Product, and User Experience (UX). 
+
+Between 2015 and 2022 they have been variably created, decommissioned, updated, researched, combined — and also neglected in various ways and at various times. All have had periods of time when their ownership was uncertain and their maintenance ignored. A few currently do not have product owners or content contributors. No individual guide has dedicated time allotted to updates or maintenance: it's a side project, volunteered on in staff's spare time (what spare time, you might ask, and be correct), done "in the margins of our other work," as one research participant put it. As a result, many are well out of date with our current practices.
 
 In early 2022, 18F worked on a [research sprint to assess the current state and develop next steps](https://github.com/18F/staffing/issues/864) for ongoing support of 18F Guides & Methods including near-term improvements and maintenance efficiencies, as well as recommendations for ongoing support, measurement, governance, content plan, coordination, etc.\
 [Full report](https://docs.google.com/document/d/1DzDF2GC2d5XDY4gBUteEyo6lIknvBuis4xyIXlfkzmw/edit) | [Summary deck](https://docs.google.com/presentation/d/10ei4DcKzdOkTqk_Ce4aUgRkMJAQF1jZ5tydFbfDqE-s/edit?usp=sharing)
