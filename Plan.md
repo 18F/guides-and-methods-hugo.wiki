@@ -1,6 +1,6 @@
 # What's the plan? 
 
-To be determined, pending 18F leadership decisions. [The current team](https://github.com/18F/guides-and-methods-hugo/wiki/Who-to-contact#team-roster)'s work officially ends February 3, 2023. More to come (we hope).
+To be determined, pending 18F leadership decisions. [The current team](https://github.com/18F/guides-and-methods-hugo/wiki/Who-to-contact#team-roster)'s work officially ends February 3, 2023. A three-month more limited team has been approved; this staffing issue is being drafted now. More to come (we hope).
 
 ##  [Our recommendations](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g12420c8044f_0_526)
 
