@@ -2,6 +2,8 @@
 
 ## Guides content vision statement
 
+[[Origin document](https://docs.google.com/document/d/17diDRntSvQqhz2e15VmGje9ebK85uKQUB9ejWdQYuXI/edit#)]
+
 **Long version**
 
 “Our Guides equip government staff with tools and practices to improve public services. They affirm experiences, build confidence, and empower staff to deliver better technology.”
@@ -12,7 +14,9 @@
 
 ## Guides design principles
 
-These principles are intended to help the 18F Guides + Methods team, product owners, and content contributors make design, content, and development decisions. Reviewing these should help you get started.
+[[Origin document](https://docs.google.com/document/d/1o8RIEwRFGXtxgO6g_NyI0STFH4LJ-2CF_Oc9dJq0sQ8/edit#)]
+
+These principles are intended to help the 18F Guides + Methods team, product owners, and content contributors make design, content, and development decisions. Reviewing these should help you get started. 
 
 **Reflect 18F**
 
