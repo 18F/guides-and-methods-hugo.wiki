@@ -33,6 +33,7 @@ The 18F Guides + Methods must be kept up to date. Visitors should feel confident
 
 _How we do this:_
 - Identify clear owners for all content so it’s clear who is responsible
+- Consider the longevity of content before publishing 
 - Establish organizational evolution and governance processes to enable our learnings to be funneled back into the Guides 
 - Be clear about the maturity of different practices described in our guide
 - Test new designs and workflow changes with content creators to make sure guides are easy to update
