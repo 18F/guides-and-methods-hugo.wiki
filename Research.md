@@ -20,6 +20,7 @@ Things to discuss
 # Round 2
 ## Who we talked to
 * Make sure to describe agency leads
+## How we approached recruitment, ethics, consent, all that
 ## Semi-structured interviews
 * What they were
 ### Recruiting with the open opportunities board
