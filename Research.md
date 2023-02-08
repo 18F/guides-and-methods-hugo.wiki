@@ -5,7 +5,11 @@ Things to link
 * [Card sort 1 results](https://app.mural.co/t/gsa6/m/gsa6/1670263933378/546750d4cb39cd454cab4580d429ce6d3b30b02f?sender=davidluetger1905)
 * [Card sort 2 (open) template](https://app.mural.co/t/gsa6/m/gsa6/1669745138413/2601bf91c5979baa43f3c7e0d7d18e2180de6174?sender=davidluetger1905)
 * [Card sort 2 results](https://app.mural.co/t/gsa6/m/gsa6/1671468080223/75ae713cf00f02cb0c53810262aec37311a59b25?sender=davidluetger1905)
-* Research plans
+* [Research folder](https://drive.google.com/drive/folders/1xa3o735LkVmK77cgAeQef6pQTa344iA)
+* [Research is a team sport workshop](https://docs.google.com/document/d/1pp6Fvx5M5QZKnNUrp_N7t6DrdK1n3ilbvp43OlmEaKI/edit)
+* [Interviews research plan](https://docs.google.com/document/d/18tEaHimlY_j-2cXJE_qXW_lE2P9zc67PkF-0w7JZ3c0/edit#heading=h.p5aadcilgl8z)
+* [Card sort research plan](https://docs.google.com/document/d/1J4EhTJVvEu9LyPzRMonmtjLxamP-ZaI9ZKN1xn32D_w/edit)
+* [Research recruitment templates](https://docs.google.com/document/d/1f4l_VmPZImMKBsPeoOUCvSsfCRc7Ib-QLxgHKJnacHM/edit)
 * Research notes
 * Any recordings we end up keeping
 * [Research findings presentation January 2023](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g5ecdbbee9e_0_0)
@@ -21,6 +25,7 @@ Things to discuss
 ## Who we talked to
 * Make sure to describe agency leads
 ## How we approached recruitment, ethics, consent, all that
+## "Research as a team sport"
 ## Semi-structured interviews
 * What they were
 ### Recruiting with the open opportunities board
