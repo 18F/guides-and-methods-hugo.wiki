@@ -22,15 +22,19 @@ Things to discuss
 * Brief summary of the earlier research that led into this + [links](https://docs.google.com/presentation/d/10ei4DcKzdOkTqk_Ce4aUgRkMJAQF1jZ5tydFbfDqE-s/edit#slide=id.g5ecdbbee9e_0_0)
 
 # Round 2
-## Who we talked to
+## Approach
+### Who we talked to
 * Make sure to describe agency leads
-## How we approached recruitment, ethics, consent, all that
-## "Research as a team sport"
-## Semi-structured interviews
-* What they were
+### How we approached recruitment, ethics, consent, all that
+### "Research as a team sport"
 ### Recruiting with the open opportunities board
 * Link back to guide and describe what worked and didn't for us
-## Card sort
+## Activities
+### Semi-structured interviews
+* What they were
+
+
+### Card sort
 * We did an open one and closed one sort of
 * The audience was...
 ## Other conversations and impromptu feedback
