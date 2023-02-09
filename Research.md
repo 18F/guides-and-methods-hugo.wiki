@@ -33,9 +33,9 @@ We wanted to explore...
 * We wanted to speak to real readers from across the US government and maybe some state, local, or even foreign governments...
 * Ended up with people who had experience using the guides at the US Forest Service, California Office of Digital Innovation, Centers for Medicare and Medicaid, GSA, Senate Appropriations, Indian Health Service)
 * Recruited through word of mouth/our own networks as well as the Open Opportunities Board (more on that below)
-### How we approached recruitment, ethics, consent, all that
+### How we approached recruitment, ethics, and consent
 * We looked into compensation but ultimately decided we wouldn't be able to do it here...
-* We sent a short summary of what we'd do in advance, and asked if they wanted just the whole guide
+* We sent a short summary of what we'd do in advance, and asked if they wanted just the whole interview guide guide
 * We made sure to ask if they wanted to record before the session, and set a deletion date
 * We did a schpeal before each interview, and took frequent breaks
 * Related to all tracks of the project, but we held an equity pause early on
