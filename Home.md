@@ -1,1 +1,11 @@
-Welcome: [start here](https://github.com/18F/guides-and-methods-hugo/wiki/18F-Guides-and-Methods-wiki).
+Welcome: [start here](https://github.com/18F/guides-and-methods-hugo/wiki/18F-Guides-and-Methods-wiki) or go directly to: 
+* [the introduction](https://github.com/18F/guides-and-methods-hugo/wiki/18F-Guides-and-Methods-wiki) (including background, problem statement, and vision / polestar) 
+* [decision records](https://github.com/18F/guides-and-methods-hugo/wiki/Decision-records)
+* [guide to how to support a guide](https://github.com/18F/guides-and-methods-hugo/wiki/Guide-for-Guides)
+* [how we work](https://github.com/18F/guides-and-methods-hugo/wiki/How-we-work)
+* [the plan](https://github.com/18F/guides-and-methods-hugo/wiki/Plan)
+* [research rounds](https://github.com/18F/guides-and-methods-hugo/wiki/Research:-1---Rounds)
+* [research findings](https://github.com/18F/guides-and-methods-hugo/wiki/Research:-2---Findings)
+* [research debt](https://github.com/18F/guides-and-methods-hugo/wiki/Research:-3---Debt)
+* [technical information](https://github.com/18F/guides-and-methods-hugo/wiki/Technical-information)
+* [who to contact](https://github.com/18F/guides-and-methods-hugo/wiki/Who-to-contact)
