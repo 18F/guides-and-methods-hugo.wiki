@@ -51,5 +51,6 @@ Most of our more recent findings reside in [this presentation](https://docs.goog
 * Metrics and usage analysis
 * Survey or Touchpoints
 * Unexplored leads
+* Un-contacted respondantss?
 
 # Other resources
