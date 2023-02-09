@@ -75,15 +75,17 @@ We wanted to explore...
 
 Most of our more recent findings reside in [this presentation](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g5ecdbbee9e_0_0) or [this Airtable](https://airtable.com/app6Ftwww4doq3IRV/tblcgMucyEoJQMtkR/viwk9gOH6b1TkzcIG?blocks=hide) (GSA- or 18F-only, respectively). The initial round of research is summarized in [this presentation](https://docs.google.com/presentation/d/10ei4DcKzdOkTqk_Ce4aUgRkMJAQF1jZ5tydFbfDqE-s/edit#slide=id.g5ecdbbee9e_0_0), but the data also resides in [the same Airtable](https://airtable.com/app6Ftwww4doq3IRV/tblcgMucyEoJQMtkR/viwk9gOH6b1TkzcIG?blocks=hide), with similar permission restrictions.
 
-# Known research debt and opportunities
+# Known research debt and opportunities -> add detail and "chunkify"
 * Research with more external readers to determine the overall value of Guides + Methods
 * Directed research with assistive tech users
   * We ultimately did not pursue an early plan to recruit some users of assistive tech through SourceAmerica
   * Reasons we wanted to + reasons it didn't happen
 * Usability testing of existing site emerging prototype
 * More IA testing and card sorting
+  * How many?
 * Metrics and usage analysis
 * Survey or Touchpoints
+  * Add detail
 * Unexplored leads
 * Un-contacted respondantss?
 
