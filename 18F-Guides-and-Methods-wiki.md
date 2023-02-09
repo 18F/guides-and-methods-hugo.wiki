@@ -1,5 +1,7 @@
-# Welcome to the 18F Guides + Methods wiki!
-We're using this to document our work to centralize the 18F Guides + Methods. The primary audience for the wiki is new and current 18F team members working on the Guides + Methods. 18F folks working on this might also want to check out [this Welcome new 18F Guides teammate doc (18F only)](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#heading=h.jg4z5dw31r92) that explains a bit more about this team and how we're managing centralization work.
+# Welcome to the 18F Guides + Methods wiki
+We're using this to document our work to centralize the 18F Guides + Methods. 
+
+The primary audience for the wiki is new and current 18F team members working on the Guides + Methods. 18F folks working on this might also want to check out [this Welcome new 18F Guides teammate doc (18F only)](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#heading=h.jg4z5dw31r92) that explains a bit more about this team and how we're managing centralization work.
 
 # Problem statement
 The 18F Guides and Methods are important foundation documentation and are used across government and beyond.
@@ -18,7 +20,7 @@ Based on that product owner research report's recommendations, 18F leadership id
 
 [This initial solo staffing issue](https://github.com/18F/staffing/issues/864) was built upon by [the more recent team](https://github.com/18F/guides-and-methods-hugo/wiki/Who-to-contact#team-roster) [assigned for six months](https://github.com/18F/staffing/issues/881), developing a research-based, [coded prototype](https://federalist-1d60e1c6-edfd-4ed3-b30a-e8a2a15b5cae.sites.pages.cloud.gov/site/18f/guides-and-methods-hugo/) and a lightly tested [initial combined information architecture](https://docs.google.com/spreadsheets/d/1p-qz4tctoRItMkrINCwo5A5cE4d_98ofkLO2qcO96mY/edit#gid=0).
 
-The future of this work is currently (now being February 2023) in question, pending 18F leadership decisions. A three-month more limited team has been approved; this staffing issue is being drafted now.
+The future of this work is currently (now being February 2023) in question, pending 18F leadership decisions. A three-month more limited team has been approved; [this staffing issue](https://docs.google.com/document/d/1xZEHyPEDuEpcZqnHgOrFP78WqYlEWWzWYxSW8L59Ymk/edit) (GSA-only) is being drafted now.
 
 # Vision / Polestar
 We’re creating principles, standards, technical infrastructure, and governance that 18F can follow to improve the quality of its Guides so that our employees, agency partners, and the civic tech community can learn and apply our methods to their technology modernization projects.
