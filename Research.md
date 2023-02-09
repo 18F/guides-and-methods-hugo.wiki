@@ -1,5 +1,4 @@
 # Everything index
-Things to link
 * [AirTable](https://airtable.com/app6Ftwww4doq3IRV/tblcgMucyEoJQMtkR/viwk9gOH6b1TkzcIG?blocks=hide)
 * [Card sort 1 (closed) template](https://app.mural.co/t/gsa6/m/gsa6/1670263628425/fa4654e7dd26362585ba44991be613daa422f3bb?sender=davidluetger1905)
 * [Card sort 1 results](https://app.mural.co/t/gsa6/m/gsa6/1670263933378/546750d4cb39cd454cab4580d429ce6d3b30b02f?sender=davidluetger1905)
