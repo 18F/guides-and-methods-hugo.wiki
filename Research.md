@@ -7,6 +7,7 @@
 * [Research folder](https://drive.google.com/drive/folders/1xa3o735LkVmK77cgAeQef6pQTa344iA)
 * [Research is a team sport workshop](https://docs.google.com/document/d/1pp6Fvx5M5QZKnNUrp_N7t6DrdK1n3ilbvp43OlmEaKI/edit)
 * [Interviews research plan](https://docs.google.com/document/d/18tEaHimlY_j-2cXJE_qXW_lE2P9zc67PkF-0w7JZ3c0/edit#heading=h.p5aadcilgl8z)
+* [Interview guide / script](https://docs.google.com/document/d/1R3FUKL0by1sHZOV5XbTRZAVGDdiWgWC7Ycsw7yJSvTw/edit?usp=share_link)
 * [Card sort research plan](https://docs.google.com/document/d/1J4EhTJVvEu9LyPzRMonmtjLxamP-ZaI9ZKN1xn32D_w/edit)
 * [Research recruitment templates](https://docs.google.com/document/d/1f4l_VmPZImMKBsPeoOUCvSsfCRc7Ib-QLxgHKJnacHM/edit)
 * [Research notes folder](https://drive.google.com/drive/folders/1FflYdh1lLIfJ-JoxsdlT7L9lMosiGtBp)
@@ -16,7 +17,10 @@
 ---
 
 # Round 1
-* Brief summary of the earlier research that led into this + [links](https://docs.google.com/presentation/d/10ei4DcKzdOkTqk_Ce4aUgRkMJAQF1jZ5tydFbfDqE-s/edit#slide=id.g5ecdbbee9e_0_0)
+* Brief summary of the earlier research that led into this + [links](https://docs.google.com/presentation/d/10ei4DcKzdOkTqk_Ce4aUgRkMJAQF1jZ5tydFbfDqE-s/edit#slide=id.g5ecdbbee9e_0_0)...
+* There was a round of research earlier in 2022 that focused on the internal audience, internal maintainers, authors, and the barriers to keeping the guides up to date...
+* There were x interviews and other methods...
+* It generally concluded that...
 
 # Round 2
 ## Approach
