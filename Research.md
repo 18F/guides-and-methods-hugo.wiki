@@ -10,7 +10,7 @@ Things to link
 * [Interviews research plan](https://docs.google.com/document/d/18tEaHimlY_j-2cXJE_qXW_lE2P9zc67PkF-0w7JZ3c0/edit#heading=h.p5aadcilgl8z)
 * [Card sort research plan](https://docs.google.com/document/d/1J4EhTJVvEu9LyPzRMonmtjLxamP-ZaI9ZKN1xn32D_w/edit)
 * [Research recruitment templates](https://docs.google.com/document/d/1f4l_VmPZImMKBsPeoOUCvSsfCRc7Ib-QLxgHKJnacHM/edit)
-* Research notes
+* [Research notes folder](https://drive.google.com/drive/folders/1FflYdh1lLIfJ-JoxsdlT7L9lMosiGtBp)
 * Any recordings we end up keeping
 * [Research findings presentation January 2023](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g5ecdbbee9e_0_0)
 
