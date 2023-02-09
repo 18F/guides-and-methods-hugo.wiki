@@ -78,8 +78,8 @@ Most of our more recent findings reside in [this presentation](https://docs.goog
 # Known research debt and opportunities
 * Research with more external readers to determine the overall value of Guides + Methods
 * Directed research with assistive tech users
- * We ultimately did not pursue an early plan to recruit some users of assistive tech through SourceAmerica
- * Reasons we wanted to + reasons it didn't happen
+  * We ultimately did not pursue an early plan to recruit some users of assistive tech through SourceAmerica
+  * Reasons we wanted to + reasons it didn't happen
 * Usability testing of existing site emerging prototype
 * More IA testing and card sorting
 * Metrics and usage analysis
