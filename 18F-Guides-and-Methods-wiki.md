@@ -20,5 +20,5 @@ Based on that product owner research report's recommendations, 18F leadership id
 
 The future of this work is currently (now being February 2023) in question, pending 18F leadership decisions. A three-month more limited team has been approved; this staffing issue is being drafted now.
 
-# Vision
+# Vision / Polestar
 We’re creating principles, standards, technical infrastructure, and governance that 18F can follow to improve the quality of its Guides so that our employees, agency partners, and the civic tech community can learn and apply our methods to their technology modernization projects.
