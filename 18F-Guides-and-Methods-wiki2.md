@@ -1,4 +1,4 @@
-Welcome: [start here](https://github.com/18F/guides-and-methods-hugo/wiki/18F-Guides-and-Methods-wiki) or go directly to: 
+Welcome! [start here](https://github.com/18F/guides-and-methods-hugo/wiki/18F-Guides-and-Methods-wiki) or go directly to: 
 * [the introduction](https://github.com/18F/guides-and-methods-hugo/wiki/18F-Guides-and-Methods-wiki) (including background, problem statement, and vision / polestar) 
 * [decision records](https://github.com/18F/guides-and-methods-hugo/wiki/Decision-records)
 * [guide to how to support a guide](https://github.com/18F/guides-and-methods-hugo/wiki/Guide-for-Guides)
