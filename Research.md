@@ -42,8 +42,15 @@ We wanted to explore...
 * Bias acknowledgement in the research plan
 * Read through the [Ethical Researchers Checklist] (link)
 ### "Research as a team sport"
+* The beginning of the project was going to be research heavy and that's a lot for one researcher to do, so we held [an exercise](https://docs.google.com/document/d/1pp6Fvx5M5QZKnNUrp_N7t6DrdK1n3ilbvp43OlmEaKI/edit) to hash out what everyone's role was...
+* More...
 ### Recruiting with the open opportunities board
 * Link back to guide and describe what worked and didn't for us
+* We wanted to do a bit better than "I know a guy" for finding research participants, and wanted to make sure we spoke to real readers from multiple agencies...
+* So we tried out the OOB (what is it, etc.)...
+* Got some good hits...
+* A few turned out not to be good matches so there was some screening effort in the beginning...
+* After initial round it would have required some external marketing to go further
 ## Activities
 ### Semi-structured interviews
 * What they were
@@ -71,8 +78,8 @@ Most of our more recent findings reside in [this presentation](https://docs.goog
 # Known research debt and opportunities
 * Research with more external readers to determine the overall value of Guides + Methods
 * Directed research with assistive tech users
-** We ultimately did not pursue an early plan to recruit some users of assistive tech through SourceAmerica
-** Reasons we wanted to + reasons it didn't happen
+ * We ultimately did not pursue an early plan to recruit some users of assistive tech through SourceAmerica
+ * Reasons we wanted to + reasons it didn't happen
 * Usability testing of existing site emerging prototype
 * More IA testing and card sorting
 * Metrics and usage analysis
