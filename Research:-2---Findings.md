@@ -27,7 +27,10 @@
 * [Shared infrastructure fails](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1662e0acdcc_0_0)
 * [Poor site maintenance](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g167c09e3f87_0_23)
 * [Ownership challenges](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1662e0acdcc_0_16)
-### Select other hypotheses
+### Select other hypotheses (split out as some of these were central to what we did on the project)
+* We should combine the guides (reasons x, y, and z)
+* Guides should be editable by folks from a wide variety of knowledge levels (CMS)
+* Guild leaders should not be the owners
 ### More
 * ...
 ## TBD
