@@ -1,4 +1,13 @@
 # How to use the AirTable base
+* Nuggets
+* Themes
+* Guide / Method
+* Interviews
+* Hypotheses
+* Hypotheses backlog
+* Design / feature ideas
+* Research questions
+
 # Findings and data
 ### Who was the audience after all?
 * We found it was dependent on the guides and the authors
@@ -18,6 +27,7 @@
 * [Shared infrastructure fails](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1662e0acdcc_0_0)
 * [Poor site maintenance](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g167c09e3f87_0_23)
 * [Ownership challenges](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1662e0acdcc_0_16)
+### Select other hypotheses
 ### More
 * ...
 ## TBD
