@@ -1,4 +1,5 @@
-This [Hello new team document](https://docs.google.com/document/d/1KJGVpTQAsZU9mUC8F_SO4R-seP02DCX6szuxdf5dXS4/edit) (18F only) goes into more detail about how Team Rocket worked. 
+For more information on _how we worked_, check out this [Hello new team document](https://docs.google.com/document/d/1KJGVpTQAsZU9mUC8F_SO4R-seP02DCX6szuxdf5dXS4/edit) (18F only). 
+To learn more about _what we did_ and find links to key artifacts, look at this [18F Guides new teammate document](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#) (18F only).  
 
 # Recurring meetings
 
@@ -27,4 +28,3 @@ All of our project documentation lives in this [Google Drive folder](https://dri
 - [Compliance](https://drive.google.com/drive/folders/1nNxrOS8gNoEp2ZQORZFHXHP6RuVSw3Lu)
 - [Governance/Process](https://drive.google.com/drive/folders/1Qsboj4je6cv3oDI_ylq0dMmZfX-ZDCBh)
 
-For links to key artifacts, check out this [18F Guides new teammate document (18F only)](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#). 
