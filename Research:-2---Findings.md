@@ -1,8 +1,24 @@
+# How to use the AirTable base
 # Findings and data
-## How to use the AirTable base
-## Who was the audience after all?
-## Are the guides valuable? Which ones?
-## More
+### Who was the audience after all?
+* We found it was dependent on the guides and the authors
+* Some were explicitly geared toward outside readers, others to TTS and 18F staff
+* But the [audience definitely isn't just internal](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1fbe2dd1686_0_267)
+* And [they are a valuable internal resource](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1fbe2dd1686_0_274)
+### Are the guides valuable? Which ones?
+* [They are referenced and replicated broadly](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1a21e9588ee_0_72)
+* [They have a wide reach](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1a21e9588ee_0_109)
+* [They bring people to government](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1a21e9588ee_0_141)
+* [They improve awareness of 18F](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1fbe2dd1686_0_281)
+### Success stories
+* Senate Appropriations + the De-Risking Guide
+* Indian Health Services + the UX Guide
+* US Forest Service + UX Methods
+### But also
+* [Shared infrastructure fails](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1662e0acdcc_0_0)
+* [Poor site maintenance](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g167c09e3f87_0_23)
+* [Ownership challenges](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g1662e0acdcc_0_16)
+### More
 * ...
 ## TBD
 
