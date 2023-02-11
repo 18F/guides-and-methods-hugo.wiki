@@ -4,7 +4,7 @@
 
 
 ## Governance decision records
-[Accessibility for the Guides team](https://docs.google.com/document/d/1WTX6xpxnw6rNWct5nYnmrn_YLu_jkIaYQGOhmWfbt08/edit#heading=h.s363ul3nlerj) (GSA only) contains those approaches
+[Accessibility for the Guides team](https://docs.google.com/document/d/1WTX6xpxnw6rNWct5nYnmrn_YLu_jkIaYQGOhmWfbt08/edit#heading=h.s363ul3nlerj) (GSA only) contains accessibility approaches
 
 ## Terminology decision records
 
