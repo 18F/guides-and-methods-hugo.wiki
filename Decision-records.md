@@ -4,7 +4,7 @@
 
 
 ## Governance decision records
-
+[Accessibility for the Guides team](https://docs.google.com/document/d/1WTX6xpxnw6rNWct5nYnmrn_YLu_jkIaYQGOhmWfbt08/edit#heading=h.s363ul3nlerj) (GSA only) contains those approaches
 
 ## Language decision records
 
@@ -16,3 +16,6 @@ Our team agreed on terminology changes for our work together:
 
 ## Technical / architectural decision records
 
+
+## How the team worked
+[Hello new team](https://docs.google.com/document/d/1KJGVpTQAsZU9mUC8F_SO4R-seP02DCX6szuxdf5dXS4/edit#heading=h.jg4z5dw31r92) provides an overview of how this team worked together best
