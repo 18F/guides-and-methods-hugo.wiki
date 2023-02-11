@@ -90,6 +90,7 @@ _Ask yourself:_
 # Who is responsible for what
 
 (Please note that this is a recommendation that has not been fully discussed and implemented.)
+
 The Guides ecosystem will be led by the Guides team, who will be responsible for identifying gaps and redundancies in the Guides. 
 
 [PERSON LEADING GUIDES TEAM] is responsible for final decisions regarding major updates, information architecture changes, and strategic direction for the Guides and Methods.
