@@ -16,5 +16,7 @@ Most recently, the team has been:
 * Malaika Carpenter — content strategist
 * Ryan Johnson — content strategist
 
-### (an email tip)
-GSA email addresses tend to be (full first name).(full last name) at gsa dot gov.
+### How to contact us
+Find us on the TTS Slack instance: we're all easily searchable there. Or you can see our GitHub usernames through the contributions to this wiki.
+
+If you're not in our Slack, here's a lukewarm tip: GSA email addresses tend to be (full first name).(full last name) at gsa dot gov.
