@@ -6,9 +6,9 @@
 ## Governance decision records
 [Accessibility for the Guides team](https://docs.google.com/document/d/1WTX6xpxnw6rNWct5nYnmrn_YLu_jkIaYQGOhmWfbt08/edit#heading=h.s363ul3nlerj) (GSA only) contains those approaches
 
-## Language decision records
+## Terminology decision records
 
-Our team agreed on terminology changes for our work together ([original doc](https://docs.google.com/document/d/1k5TaNfuGRyf3UdUXyqHUvG8MkRWydbGN-a24lfTdlKc/edit)) (GSA only): 
+Our team agreed on language changes in our work together ([original doc](https://docs.google.com/document/d/1k5TaNfuGRyf3UdUXyqHUvG8MkRWydbGN-a24lfTdlKc/edit)) (GSA only): 
 * “Master” became “main” — commonly done across 18F teams at this point to avoid terminology associated with slavery and oppression
 * “North star” became “polestar” — the global south can’t see the north star
 * “Sprint” became “iteration” — we shouldn’t be sprinting all the time and not everyone can sprint
