@@ -15,3 +15,6 @@ Most recently, the team has been:
 * Erica Vosseller — account manager
 * Malaika Carpenter — content strategist
 * Ryan Johnson — content strategist
+
+### (an email tip)
+GSA email addresses tend to be (full first name).(full last name) at gsa dot gov.
