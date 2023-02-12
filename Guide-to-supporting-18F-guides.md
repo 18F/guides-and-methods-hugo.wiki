@@ -115,7 +115,7 @@ The Guides ecosystem will be led by the Guides team, who will be responsible for
 
 # How we determine when changes need to be made
 Each guide will undergo a yearly [?] review in order to understand if content needs to be updated, otherwise changed, or retired. 
-This review will take into account the 18F Guides site index; reviewers should check previous decisions and notes in order to prioritize and plan for needed changes. 
+This review will take into account the [18F Guides site index] (https://docs.google.com/spreadsheets/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit#); reviewers should check previous decisions and notes in order to prioritize and plan for needed changes. 
 
 
 
