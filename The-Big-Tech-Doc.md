@@ -15,7 +15,7 @@ This is an outline of the technical sections:
 # Getting Access
 
 ## Repository Access
-All  of the repositories are public, so you can access each one by going to the GitHub link listed in the [18F guides index](https://docs.google.com/spreadsheets/u/0/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit). (?Double check if you need a GitHub account to see files and PRs. If so, add those instructions.) 
+All  of the repositories are public, so you can access each one by going to the GitHub link listed in the [18F guides index 🔐 ](https://docs.google.com/spreadsheets/u/0/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit). (?Double check if you need a GitHub account to see files and PRs. If so, add those instructions.) 
 To make changes to content or code (known as “write access”), ask…should this be Claire or Anne? Or both?
 Preview links
 If you’re asked to review a change (also known as a “pull request” or a “PR”), visit the Federalist Preview link to see the proposed changes. At the bottom of a PR, click on View details > federalist/build > Details. Also, share these URLs when you’re asking for feedback or approval on a change. You do not need a GitHub account to view a preview link.
