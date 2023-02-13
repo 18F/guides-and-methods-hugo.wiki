@@ -1,10 +1,12 @@
 # Decision records of all types
 
 ## Content decision records
-
+[The 18F Guides content vision statement](https://github.com/18F/guides-and-methods-hugo/wiki/Guide-to-supporting-18F-guides#guides-content-vision-statement) and [exercise we used to produce it](https://docs.google.com/document/d/17diDRntSvQqhz2e15VmGje9ebK85uKQUB9ejWdQYuXI/edit#), based on [this workshop](https://docs.google.com/presentation/d/1fZKgEyD2rYRuKE4_ysixLIRGrQQZLfl0XmyTDPv61tc/edit#slide=id.gec842a5326_0_0) (GSA only)
 
 ## Governance decision records
 [Accessibility for the Guides team](https://docs.google.com/document/d/1WTX6xpxnw6rNWct5nYnmrn_YLu_jkIaYQGOhmWfbt08/edit#heading=h.s363ul3nlerj) (GSA only) contains accessibility approaches
+
+Many other governance decisions are in the [Guide to supporting 18F guides](https://github.com/18F/guides-and-methods-hugo/wiki/Guide-to-supporting-18F-guides).
 
 ## Terminology decision records
 
