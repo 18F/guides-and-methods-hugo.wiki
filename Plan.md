@@ -10,3 +10,13 @@ To be determined, pending 18F leadership decisions. [The current team](https://g
 
 Briefly:
 **Dedicate** the Guides & Methods team as continuous **ongoing staff** (more persistent than projects) to build a combined CMS, tech stack, information architecture, content, and governance / process. Create and connect a new **triple loop learning process** with the help of account managers and supervisors to integrate what we learn, how we change, and our strategic shifts into **our most-public offerings**.
+
+## Debt of various types
+
+### Research
+
+### Technical
+
+## Smaller items that could be split out
+
+* 
