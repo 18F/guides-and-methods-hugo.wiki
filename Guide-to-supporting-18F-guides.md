@@ -2,7 +2,7 @@
 
 ## Guides content vision statement
 
-[[Origin document(18F only 🔒)](https://docs.google.com/document/d/17diDRntSvQqhz2e15VmGje9ebK85uKQUB9ejWdQYuXI/edit#)]
+[Origin document (18F only 🔒)](https://docs.google.com/document/d/17diDRntSvQqhz2e15VmGje9ebK85uKQUB9ejWdQYuXI/edit#)
 
 **Long version**
 
@@ -14,7 +14,7 @@
 
 ## Guides design principles
 
-[[Origin document (18F only 🔒)](https://docs.google.com/document/d/1o8RIEwRFGXtxgO6g_NyI0STFH4LJ-2CF_Oc9dJq0sQ8/edit#)]
+[Origin document (18F only 🔒)](https://docs.google.com/document/d/1o8RIEwRFGXtxgO6g_NyI0STFH4LJ-2CF_Oc9dJq0sQ8/edit#)
 
 These principles are intended to help the 18F Guides + Methods team, product owners, and content contributors make design, content, and development decisions. Reviewing these should help you get started. 
 
