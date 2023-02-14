@@ -2,7 +2,7 @@
 
 We're using this to document our work to centralize the 18F Guides + Methods.
 
-The primary audience for the wiki is new and current 18F team members working on the Guides + Methods. 18F folks working on this might also want to check out [this Welcome new 18F Guides teammate doc (18F only 🔒](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#heading=h.jg4z5dw31r92) that explains a bit more about this team and how we're managing centralization work.
+The primary audience for the wiki is new and current 18F team members working on the Guides + Methods. 18F folks working on this might also want to check out [this Welcome new 18F Guides teammate doc (18F only 🔒)](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#heading=h.jg4z5dw31r92) that explains a bit more about this team and how we're managing centralization work.
 
 # Problem statement
 The 18F Guides and Methods are important foundation documentation and are used across government and beyond.
