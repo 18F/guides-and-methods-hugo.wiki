@@ -35,3 +35,14 @@ The future of this work is currently (now being February 2023) in question, pend
 
 # Vision / Polestar
 We’re creating principles, standards, technical infrastructure, and governance that 18F can follow to improve the quality of its Guides so that our employees, agency partners, and the civic tech community can learn and apply our methods to their technology modernization projects.
+
+## Foundational documentation
+
+* [18F guides index (18F only 🔒)](https://docs.google.com/spreadsheets/u/0/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit): Inventory of guides sites, includes purpose statement, product owners, notes on branding, links to GitHub repos, and more
+* [Team Rocket mega deck (18F only 🔒)](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g5ecdbbee9e_0_0): The most comprehensive version of our presentations, includes project background, research findings, success stories, what the team did, recommendations, and more
+* [Research Airtable (18F only 🔒)](https://airtable.com/app6Ftwww4doq3IRV/tblcgMucyEoJQMtkR?blocks=hide) containing all takeaways from the beginning of this work 
+* [Prototype of consolidated Guides + Methods site](https://federalist-1d60e1c6-edfd-4ed3-b30a-e8a2a15b5cae.sites.pages.cloud.gov/site/18f/guides-and-methods-hugo/)
+* [Unified information architecture (18F only 🔒)](https://docs.google.com/spreadsheets/d/1p-qz4tctoRItMkrINCwo5A5cE4d_98ofkLO2qcO96mY/edit#gid=0): Initial draft of a unified information architecture for all the guides
+
+To learn more about what Team Rocket did and find links to other key artifacts, look at this [18F Guides new teammate document (18F only 🔒)](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#).   
+
