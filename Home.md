@@ -36,7 +36,7 @@ The future of this work is currently (now being February 2023) in question, pend
 # Vision / Polestar
 We’re creating principles, standards, technical infrastructure, and governance that 18F can follow to improve the quality of its Guides so that our employees, agency partners, and the civic tech community can learn and apply our methods to their technology modernization projects.
 
-## Foundational documentation
+# Foundational documentation
 
 * [18F guides index (18F only 🔒)](https://docs.google.com/spreadsheets/u/0/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit): Inventory of guides sites, includes purpose statement, product owners, notes on branding, links to GitHub repos, and more
 * [Team Rocket mega deck (18F only 🔒)](https://docs.google.com/presentation/d/1Tz7ltY5O-Z4VVj6LVdyegGFvg4tWOiOn9wsVcj6foWU/edit#slide=id.g5ecdbbee9e_0_0): The most comprehensive version of our presentations, includes project background, research findings, success stories, what the team did, recommendations, and more
