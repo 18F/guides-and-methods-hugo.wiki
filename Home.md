@@ -44,5 +44,5 @@ We’re creating principles, standards, technical infrastructure, and governance
 * [Prototype of consolidated Guides + Methods site](https://federalist-1d60e1c6-edfd-4ed3-b30a-e8a2a15b5cae.sites.pages.cloud.gov/site/18f/guides-and-methods-hugo/)
 * [Unified information architecture (18F only 🔒)](https://docs.google.com/spreadsheets/d/1p-qz4tctoRItMkrINCwo5A5cE4d_98ofkLO2qcO96mY/edit#gid=0): Initial draft of a unified information architecture for all the guides
 
-To learn more about what Team Rocket did and find links to other key artifacts, look at this [18F Guides new teammate document (18F only 🔒)](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#).   
+To learn more about what Team Rocket did and find links to other key artifacts, look at this [18F Guides new teammate document (18F only 🔒)](https://docs.google.com/document/d/1Y3tGTFq5oGaQU4CAmKqP4VCIaJNE5H_bqAiZFKPGIDg/edit#). To learn more about how Team Rocket organized work, see [How we work](https://github.com/18F/guides-and-methods-hugo/wiki/How-we-work).  
 
