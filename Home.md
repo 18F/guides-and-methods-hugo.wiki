@@ -10,7 +10,17 @@ The 18F Guides and Methods are important foundation documentation and are used a
 Some of them have become outdated over time or otherwise need a revamp. They’re often supported unevenly, by TTS guilds or 18F chapters as people have time available rather than with ongoing steady and resourced support. Most need an assessment of how people use them today and what improvements would be most effective in the near-term, as well as recommendations for what metrics will help them improve on an ongoing basis. The guides are currently maintained in discrete repositories; this investigation is also an opportunity to identify maintenance efficiencies.
 
 # Background
-The [Guides + Methods](https://18f.gsa.gov/guides/) launched in 2015 in a very different configuration: at that time, the list included Accessibility, Analytics, Agile, APIs, Automated Testing, Before You Ship, Content, Design Methods, Federalist Content Guide, Frontend, Grouplets, the Guides Template, Inter-Agency Agreements with 18F, Joining 18F!, and Open Source. Today, they include [18F Visual Identity/Brand](https://brand.18f.gov/), [Accessibility](https://pages.18f.gov/accessibility/), [Agile](https://agile.18f.gov/), [Content](https://pages.18f.gov/content-guide/), [De-risking](https://derisking-guide.18f.gov/) (Acquisition), [Engineering Practices](https://engineering.18f.gov/), [Engineering Hiring](https://eng-hiring.18f.gov/), [Methods](https://methods.18f.gov/), [Product](https://product-guide.18f.gov/), and [User Experience](https://ux-guide.18f.gov/) (UX).
+The [Guides + Methods](https://18f.gsa.gov/guides/) launched in 2015 in a very different configuration: at that time, the list included Accessibility, Analytics, Agile, APIs, Automated Testing, Before You Ship, Content, Design Methods, Federalist Content Guide, Frontend, Grouplets, the Guides Template, Inter-Agency Agreements with 18F, Joining 18F!, and Open Source. Today, they include:
+* [18F Visual Identity/Brand](https://brand.18f.gov/)
+* [Accessibility](https://pages.18f.gov/accessibility/)
+* [Agile](https://agile.18f.gov/)
+* [Content](https://pages.18f.gov/content-guide/)
+* [De-risking](https://derisking-guide.18f.gov/) (Acquisition)
+* [Engineering Practices](https://engineering.18f.gov/)
+* [Engineering Hiring](https://eng-hiring.18f.gov/)
+* [Methods](https://methods.18f.gov/)
+* [Product](https://product-guide.18f.gov/)
+* [User Experience](https://ux-guide.18f.gov/) (UX)
 
 Between 2015 and 2022 they have been variably created, decommissioned, updated, researched, combined — and also neglected in various ways and at various times. All have had periods of time when their ownership was uncertain and their maintenance ignored. A few currently do not have product owners or content contributors. No individual guide has dedicated time allotted to updates or maintenance: it's a side project, volunteered on in staff's spare time (what spare time? you might ask, and be correct), done "in the margins of our other work," as one research participant put it. As a result, many are well out of date with our current practices.
 
