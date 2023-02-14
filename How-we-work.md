@@ -1,6 +1,4 @@
-# How we work
-
-## Recurring meetings
+# Recurring meetings
 
 The team had the following recurring meetings on the calendar: 
 - Co-working, 1 hour 2x/week
@@ -9,11 +7,11 @@ The team had the following recurring meetings on the calendar:
 - Research synthesis, 1 hour 1x/week + 30 mins 1x/week
 - Alternating retro/equity pause, 1 hour 1x/week
 
-## Task management
+# Task management
 
 The team used [Trello (18F only 🔒)](https://trello.com/b/vftHkjuF/guides-team) to manage the tasks in each iteration and maintain a backlog of tasks. 
 
-## Where we document
+# Where we document
 
 All of our project documentation lives in this [Google Drive folder (18F only 🔒](https://drive.google.com/drive/folders/1SB5do3YrjswP3XAIH7x-nYitECGVYNcc?usp=sharing). Within that folder, you'll find these sub-folders:
 - [Meeting notes](https://drive.google.com/drive/folders/1OhoOTwpCQ0Of2XrAYI1AqaANNnaqk_YW?usp=share_link)
@@ -27,7 +25,7 @@ All of our project documentation lives in this [Google Drive folder (18F only �
 - [Compliance](https://drive.google.com/drive/folders/1nNxrOS8gNoEp2ZQORZFHXHP6RuVSw3Lu)
 - [Governance/Process](https://drive.google.com/drive/folders/1Qsboj4je6cv3oDI_ylq0dMmZfX-ZDCBh)
 
-## About Team Rocket
+# About Team Rocket
 
 For more information on how Team Rocket worked, check out this [Hello new team document (18F only 🔒)](https://docs.google.com/document/d/1KJGVpTQAsZU9mUC8F_SO4R-seP02DCX6szuxdf5dXS4/edit).
 
