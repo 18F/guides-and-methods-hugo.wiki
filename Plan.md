@@ -18,6 +18,7 @@ For more, see this [presentation to 18F Leadership with our recommendations](htt
 ## Debt of various types
 
 ### Research
+see [Research 3 - Debt and Opportunities](https://github.com/18F/guides-and-methods-hugo/wiki/Research-3)-Debt-and-opportunities)
 
 ### Technical
 
