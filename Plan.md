@@ -17,11 +17,20 @@ For more, see this [presentation to 18F Leadership with our recommendations](htt
 
 In exploring how we might operationalize the maintenance of the Guides + Methods — addressing a core issue with the current state — we used a *triple loop learning process.* This model allowed us to articulate how the Guides + Methods relate to 18F's work and connect the evolution of 18F's practices with the upkeep of the Guides + Methods.
 
-We first imagined an ideal state: A public-facing set of principles, practices, and approaches would attract new talent and new business and support teams doing project work. 
+We first imagined an ideal state:  
+- Underlying the triple loop learning process is a public-facing set of principles, practices, and approaches attract new talent and new business and support teams doing project work.
 - The first loop is at the project level: project teams do work, learn lessons, try new things, and adjust as they go. 
 - The second level is at the cross-project level: lessons learned from individual projects are shared and new approaches are validated by others. 
-- The final loop is at the organizational level: At regular intervals, the organization would edit the public-facing set of principles, practices, and approaches in order to incorporate learnings and resources from across projects, thus documenting and propagating the organization's evolution.
+- The final loop is at the organizational level: At regular intervals, the organization reflects on and considers how to adjust principles, practices, and approaches based on learnings from across projects, thus documenting and propagating the organization's evolution.
 ![Ideal simplified triple loop learning process](https://user-images.githubusercontent.com/42982184/219403131-51575ed7-ae01-4ef5-8c2e-d4cade7b7ea3.png)
+
+Next we mapped our current 18F activities, processes, and knowledge repositories against that ideal state to reveal gaps:
+![Current state of 18F processes](https://user-images.githubusercontent.com/42982184/219454634-c80333f3-a403-42e8-9bf1-385a13703420.png)
+
+Finally, we proposed some new structures and processes that could be implemented to close loops and operationalize the ideal state.   
+![Future state](https://user-images.githubusercontent.com/42982184/219498051-8ed21c0a-e2f5-4b9f-aba2-88263b44630f.png)
+
+More details on the future state proposal TKTK
 
 ## Debt of various types
 
