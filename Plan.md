@@ -25,9 +25,11 @@ We first imagined an ideal state:
 ![Ideal simplified triple loop learning process](https://user-images.githubusercontent.com/42982184/219403131-51575ed7-ae01-4ef5-8c2e-d4cade7b7ea3.png)
 
 Next we mapped our current 18F activities, processes, and knowledge repositories against that ideal state to reveal gaps. Our current state has lots of broken links, dotted lines that may or may not happen, and absolutely no re-looping in of learnings in aggregate: patterns that we know of that haven’t been documented for new folks.
+
 ![Current state of 18F processes](https://user-images.githubusercontent.com/42982184/219454634-c80333f3-a403-42e8-9bf1-385a13703420.png)
 
 Finally, we proposed some new structures and processes that could be implemented to close loops and operationalize how our organization learns and evolves and retains that learning:
+
 ![Future state](https://user-images.githubusercontent.com/42982184/219498051-8ed21c0a-e2f5-4b9f-aba2-88263b44630f.png)
 
 #### Team responsibilities (supported by account managers)
