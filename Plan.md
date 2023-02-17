@@ -73,7 +73,7 @@ _Update and share_
   * Guides and Methods could have a change log? Regular release notes?
   * Chief of Delivery or chapter directors could give updates at Team Coffee?
 
-The diagrams above are from [this Mural (18F only 🔒)](https://app.mural.co/t/gsa6/m/gsa6/1670264707472/bfd0969197a26bd3696ee99392357038f00594a3?sender=julialindpaintner1638) and are also outlined in [this slide deck (18F only 🔒](https://docs.google.com/presentation/d/1HV4bQ3RURAXTFeI03ewWH9pGyFX7POZueNpoUFPVOx0/edit#slide=id.g1c600a657ba_1_64).
+The diagrams above are from [this Mural (18F only 🔒)](https://app.mural.co/t/gsa6/m/gsa6/1670264707472/bfd0969197a26bd3696ee99392357038f00594a3?sender=julialindpaintner1638) and are also outlined in [this slide deck (18F only 🔒)](https://docs.google.com/presentation/d/1HV4bQ3RURAXTFeI03ewWH9pGyFX7POZueNpoUFPVOx0/edit#slide=id.g1c600a657ba_1_64).
 
 ## Debt of various types
 
