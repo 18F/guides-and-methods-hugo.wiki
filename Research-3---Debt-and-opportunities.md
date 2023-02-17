@@ -25,10 +25,9 @@ As future teams continue to develop the Hugo prototype and implement a new infor
 We ended up just scratching the surface of our card sorting plan. To validate our emerging information architecture, we did [two versions of a card sorting activity](https://github.com/18F/guides-and-methods-hugo/wiki/Research-1---Approach#card-sort), one "open" and one "closed." While we got some great insights from this, it would be good to do at least two more of each, if not more.
 
 # Metrics and usage analysis
+* There's a ton of analytics!
+* We should look into them and derive some insights!
 
 # Survey or Touchpoints
-* Add detail
-
-# Unexplored leads
-
-# Un-contacted respondents?
+* We thought about doing a survey at one point to solicit a wider range of stories (as mentioned in the first item)...
+* There are existing Touchpoints surveys on the guides (true?, so we could leverage that)
