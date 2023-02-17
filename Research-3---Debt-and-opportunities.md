@@ -22,7 +22,7 @@ This phase of the project ended up focusing broadly on guides and methods as a s
 As future teams continue to develop the Hugo prototype and implement a new information architecture, it will also be valuable to test the new design with readers from inside and out of 18F.
 
 # Additional card sorting exercises
-We ended up just scratching the surface of our card sorting plan. To validate our emerging information architecture, we did [two versions of a card sorting activity](https://github.com/18F/guides-and-methods-hugo/wiki/Research-1), one "open" and one "closed." While we got some great insights from this, it would be good to do at least two more of each, if not more.
+We ended up just scratching the surface of our card sorting plan. To validate our emerging information architecture, we did [two versions of a card sorting activity](https://github.com/18F/guides-and-methods-hugo/wiki/Research-1---Approach#card-sort), one "open" and one "closed." While we got some great insights from this, it would be good to do at least two more of each, if not more.
 
 # Metrics and usage analysis
 
