@@ -38,11 +38,12 @@ We wanted to explore...
 * What they were
 
 
+## Round 3
 ### Card sort
 * We did an open one and closed one sort of
 * The audience was...
-### Other conversations and impromptu feedback
+## Other conversations and impromptu feedback
 * Content...
-#### A light look at metrics
+## A light look at metrics
 * We poked at metrics...
 * Turns out Guides and Methods get more traffic than the main 18F site
