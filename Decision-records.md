@@ -39,6 +39,7 @@ Our team agreed on language changes in our work together ([original doc](https:/
 
 ## Technical / architectural decision records
 
+Technical and architectural decision records are documented in [this GitHub repository](https://github.com/18F/guides-and-methods-hugo/tree/main/doc/adr).
 
 ## How the team worked
 Refer to the [How we worked section](https://github.com/18F/guides-and-methods-hugo/wiki/How-we-work-&-what-we've-done#how-we-work), but [Hello new team](https://docs.google.com/document/d/1KJGVpTQAsZU9mUC8F_SO4R-seP02DCX6szuxdf5dXS4/edit#heading=h.jg4z5dw31r92) also provides an overview of how this team worked together best
