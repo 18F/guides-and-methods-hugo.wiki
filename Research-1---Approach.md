@@ -1,7 +1,6 @@
 # Round 1
-* Brief summary of the earlier research that led into this + [links](https://docs.google.com/presentation/d/10ei4DcKzdOkTqk_Ce4aUgRkMJAQF1jZ5tydFbfDqE-s/edit#slide=id.g5ecdbbee9e_0_0)...
-* There was a round of research earlier in 2022 that focused on the internal audience, internal maintainers, authors, and the barriers to keeping the guides up to date, summarized in [this presentation](https://docs.google.com/presentation/d/10ei4DcKzdOkTqk_Ce4aUgRkMJAQF1jZ5tydFbfDqE-s/edit#slide=id.g5ecdbbee9e_0_0) (GSA only)
-* There were x interviews and other methods...
+There was a round of research earlier in 2022 that focused on the internal audience, internal maintainers, authors, and the barriers to keeping the guides up to date, summarized in [this presentation](https://docs.google.com/presentation/d/10ei4DcKzdOkTqk_Ce4aUgRkMJAQF1jZ5tydFbfDqE-s/edit#slide=id.g5ecdbbee9e_0_0) (GSA only)
+
 * It generally concluded that...
 
 # Round 2
