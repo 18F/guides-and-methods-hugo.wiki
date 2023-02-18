@@ -1,4 +1,4 @@
-# How to use the [AirTable base](https://airtable.com/app6Ftwww4doq3IRV/tblcgMucyEoJQMtkR/viwk9gOH6b1TkzcIG?blocks=hide)
+# A brief tour of the [AirTable base](https://airtable.com/app6Ftwww4doq3IRV/tblcgMucyEoJQMtkR/viwk9gOH6b1TkzcIG?blocks=hide)
 * **Nuggets**
   * These are the "atomic units" from our research sessions. Each represents an observation, note, or quote either directly from or adapted from our notes.
 * **Tags (Themes)**
