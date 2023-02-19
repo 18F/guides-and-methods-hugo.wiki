@@ -1,17 +1,9 @@
 Table of contents:
-* [Background and Goals](https://github.com/18F/guides-and-methods-hugo/wiki/The-Big-Tech-Doc#background-and-goals)
-* [Why Hugo?](https://github.com/18F/guides-and-methods-hugo/wiki/The-Big-Tech-Doc#why-hugo)
-* Getting access
-* ADRs
-* Checking Performance
-* Best practices
-* Prototypes demonstrated (loose, performance test, new IA)
-* Creating new pages
-* Creating new sections
-* How the navigation works
-* Running accessibility checks
-* Roadmap to production
-* CMS Research
+* [Background and Goals](#background-and-goals)
+* [Why Hugo?](#why-hugo)
+* [Getting access](#getting-access)
+* [A tour of the Guides theme](#a-tour-of-the-guides-theme)
+* [Pushing changes to production](#pushing-changes-to-production)
 
 ## Background and Goals
 This document is for engineers new to the Guides and Methods Team. It also benefits anyone that wants to learn about [Hugo](https://gohugo.io/) as a static site generator, why it’s a good option for our partners, and best practices for building software for content editors.
@@ -33,7 +25,7 @@ A collection of Technical Requirements for the Guides & Methods: [Technical Requ
 
 A presentation on the decision process: [Engineering Huddle - Replacing Jekyll for our Guides & MethodsEngineering Huddle - Replacing Jekyll for our Guides & Methods](https://docs.google.com/presentation/u/0/d/1Adqp63pKuT_qHhkIqMtHqDNKDiLodfL0tFEk76RY-0I/edit)
 
-## Benefits
+### Benefits
 
 **You don’t have to know Go.** Although Hugo is written in the [Go](https://golang.org/) programming language to support multiple platforms, you don’t have to be a Go developer. You don’t even have to install Go. Just grab a precompiled binary from [Hugo’s Releases](https://github.com/gohugoio/hugo/releases) page. [Explain how this works on Pages]
 
@@ -78,23 +70,23 @@ You can create [page bundle archetypes](https://gohugo.io/content-management/arc
 * Image minification and resizing
 * Simple sitemap generation
 
-## Watch out for these gotchas
+### Watch out for these gotchas
 
-cloud.gov Pages requires `config.yml`, not `config.toml`, Hugo’s default. 
-See digital.gov [config.yml](https://github.com/GSA/digitalgov.gov/blob/main/config.yml)  
-and the USWDS template.
-cloud.gov Pages requires a .hugo-version file. You can use one of Hugo’s [command line converter tools](https://gohugo.io/commands/hugo_convert_toyaml/).
-Different case best practices: PascalCase, camelCase and snake_case [ii.com: Variable and Parameter Names in Hugo (featuring camelCase⁠🐫 and snake_case⁠🐍)](https://www.ii.com/hugo-variables-parameters/) 
-[Commonmark](https://commonmark.org/) Unfortunately, attribute syntax {.classNameHere} can [only be applied to headings](https://talk.commonmark.org/t/consistent-attribute-syntax/272/143) 
-Hugo does not offer official Hugo images for Docker, but they do recommend these up to date distributions: https://hub.docker.com/r/klakegg/hugo/, as stated in their [Install Hugo](https://gohugo.com.cn/getting-started/installing/#docker) documentation.	
-Commonmark claims to support [creating paragraph breaks](https://commonmark.org/help/tutorial/03-paragraphs.html#:~:text=A%20paragraph%20is%20consecutive%20lines,the%20end%20of%20the%20line.&text=paragraph.) using a \ backslash passed through the `markdownify` filter, but when I tried it, it didn’t work.
-Sitemaps are created per language. You’ll have to navigate to guide.18f.gov/en/sitemap.xml for the English sitemap.
-Learning [new basic syntax](https://gohugo.io/templates/introduction/)
-Iteration uses [range](https://gohugo.io/functions/range/) instead of `for`
-Conditional [with](https://gohugo.io/functions/with#readout) instead of `if` 
-[Multilingual archetypes](https://discourse.gohugo.io/t/multilingual-archetypes/39542/8?u=cannandev)
-Can you have two themes for different sections of a site? 
-Technically, no. There has been [some discussion](https://discourse.gohugo.io/t/how-to-have-two-themes-for-different-sections-of-a-site/1948/9) around the best way to do this. You can only have one theme at a time, which is set in the site configuration. However, we accomplished the same outcome by adding section-specific layouts, which are awesome. Read how we did this in the [‘fancy’ layout template](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.q9pw52ehzaib).
+* cloud.gov Pages requires `config.yml`, not `config.toml`, Hugo’s default. 
+* See digital.gov [config.yml](https://github.com/GSA/digitalgov.gov/blob/main/config.yml)  
+* and the USWDS template.
+* cloud.gov Pages requires a .hugo-version file. You can use one of Hugo’s [command line converter tools](https://gohugo.io/commands/hugo_convert_toyaml/).
+* Different case best practices: PascalCase, camelCase and snake_case [ii.com: Variable and Parameter Names in Hugo (featuring camelCase⁠🐫 and snake_case⁠🐍)](https://www.ii.com/hugo-variables-parameters/) 
+* [Commonmark](https://commonmark.org/) Unfortunately, attribute syntax {.classNameHere} can [only be applied to headings](https://talk.commonmark.org/t/consistent-attribute-syntax/272/143) 
+* Hugo does not offer official Hugo images for Docker, but they do recommend these up to date distributions: https://hub.docker.com/r/klakegg/hugo/, as stated in their [Install Hugo](https://gohugo.com.cn/getting-started/installing/#docker) documentation.	
+* Commonmark claims to support [creating paragraph breaks](https://commonmark.org/help/tutorial/03-paragraphs.html#:~:text=A%20paragraph%20is%20consecutive%20lines,the%20end%20of%20the%20line.&text=paragraph.) using a \ backslash passed through the `markdownify` filter, but when I tried it, it didn’t work.
+* Sitemaps are created per language. You’ll have to navigate to guide.18f.gov/en/sitemap.xml for the English sitemap.
+* Learning [new basic syntax](https://gohugo.io/templates/introduction/)
+* Iteration uses [range](https://gohugo.io/functions/range/) instead of `for`
+* Conditional [with](https://gohugo.io/functions/with#readout) instead of `if` 
+* [Multilingual archetypes](https://discourse.gohugo.io/t/multilingual-archetypes/39542/8?u=cannandev)
+* Can you have two themes for different sections of a site? 
+* Technically, no. There has been [some discussion](https://discourse.gohugo.io/t/how-to-have-two-themes-for-different-sections-of-a-site/1948/9) around the best way to do this. You can only have one theme at a time, which is set in the site configuration. However, we accomplished the same outcome by adding section-specific layouts, which are awesome. Read how we did this in the [‘fancy’ layout template](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.q9pw52ehzaib).
 
 ## Getting access
 Hugo repository
