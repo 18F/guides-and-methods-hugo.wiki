@@ -4,6 +4,7 @@ Table of contents:
 * [Background and Goals](#background-and-goals)
 * [Why Hugo?](#why-hugo)
 * [Getting access](#getting-access)
+* [Keeping the repository healthy](#keeping-the-repository-healthy)
 * [A tour of the Guides theme](#a-tour-of-the-guides-theme)
 * [Pushing changes to production](#pushing-changes-to-production)
 
