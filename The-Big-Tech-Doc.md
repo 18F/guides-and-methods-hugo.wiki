@@ -141,50 +141,52 @@ Once you get access to Touchpoints, you must log in once every 90 days or your a
 
 ## Keeping the repository healthy 
 
-Dependencies
+### Dependencies
+
 As a site administrator, you should receive email notifications for Dependabot alerts. Dependabot will create a new branch and a pull request but you have to merge it into the `main` branch.
+
 Regularly merging in dependabot updates not only keeps you up to date with dependencies and security. This activity prevents your repository from being [auto-archived](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.dj8vr8nspcer) or “frozen”. Plus, having outstanding pull requests is just a bad look since these are public repositories. 
-Branch protection
-Make sure you enable branch protection to the `main` branch. Go to Settings > Branches and apply the following options: 
-Require a pull request before merging
-Require approvals (at least one)
-Require status checks to pass before merging
-Currently `Build deployment – pages/build (cloud.gov) ` is the only check set on the main branch. See [Future work](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.e6jh3dvzcizu) for next steps.
 
+### Branch protection
 
-Branch protection
-Settings > Branches
-Apply to the main branch. Branch protection rules > Require branches to be up to date before merging: pages/build
+Make sure you enable branch protection to the `main` branch. Go to **Settings > Branches** and apply the following options: 
+
+* Require a pull request before merging
+* Require approvals (at least one)
+* Require status checks to pass before merging
+* Require branches to be up to date before merging: pages/build
+* Currently `Build deployment – pages/build (cloud.gov) ` is the only check set on the main branch. See [Future work](#future-work) for next steps.
+
 Once this setting is updated, you’ll the the build status under “View all checks”
 
-Check passed confirmation screen
-Auto-archive prevention
-This repository includes the topic `maintained` to prevent auto-archival.
-__[screenshot of repository details]__
-Webhooks
-If you’re an organization manager, you can add users and assign them roles of manager or user. You’ll need their id (for example, mine is 902). 
-Pages also provides sandboxes as their own organization. These sandboxes are useful as a staging environment outside of the public 18F organization. This is especially helpful when testing out workflows that send out notifications. 
-Go to Settings > webhooks
-Click Add webhook
-Enter Payload URL: https://pages.cloud.gov/webhook/github
-Select application/json as the Content Type
-Cloud.gov Pages team will provide you with Secret
-Keep the rest of default settings and click Add webhook to save changes
-If successfully added, you’ll notice a check icon in front of the webhook with the label “Last delivery was successful”
+### Auto-archive prevention
 
-Delete stale branches
-After a successful merge, delete the branch. 
-Running accessibility checks
+This repository includes the topic `maintained` to prevent auto-archival.
+
+### Webhooks
+
+If you’re an 18F organization manager in cloud.gov Pages, you can add users and assign them roles of manager or user. You’ll need their id (for example, mine is 902). 
+
+Pages also provides sandboxes which are useful as a staging environment outside of the public 18F organization. This is especially helpful when testing out workflows that send out notifications.
+
+The following are the repository Webhook settings for Pages, found at **Settings > webhooks**:
+
+**Payload URL**: `https://pages.cloud.gov/webhook/github`.
+**Content Type**: `application/json`
+**Secret**: provided by Pages team
+
+If you need to make changes or add another webhook, you'll notice a check icon in front of the webhook with the label “Last delivery was successful”.
+
+### Delete stale branches
+
+After a successful merge, delete the branch.
+
+### Running accessibility checks
+
 Run the following command locally. Hugo’s default port is 1313.
 ```
 pa11y-ci -s http://localhost:1313/en/sitemap.xml --sitemap-find "//localhost:[PORT]" --sitemap-replace "http://localhost:[PORT]/"
 ```
-Pa11y should be added to the CI/CD pipeline. Currently we’re using GitHub Actions. Axe or htmlcodesniffer (add version numbers here)
-Checking performance
-During the initial build, you’ll see a summary of total assets, build and paint time.
-[Screenshot]
-You can run the following commands for more details
-Hugo also offers configuration options to improve performance. Link.
 
 ## A tour of the Guides theme
 
@@ -226,87 +228,5 @@ Hugo has menu templates, or you can create your own. For a breadcrumb template �
 For the Guides + Methods, we use a combination of menu templates and custom menus. You can find those under themes -> guides -> layouts -> partials and themes -> guides -> layouts -> partials -> uswds
 A common engineering task is displaying as a list all page titles of nested directories of a current section. Jekyll and 11ty don't have functions to do that. [Show example of how this was done on other sites]. Hugo does.
 
-## Pushing changes to production
-Where the content is
-In this GitHub repository, find content organized by Section under `content/en`, or use the GitHub search feature to find the file. All content files end in `.md` for Markdown. Hugo also supports Emacs Org-Mode, AsciiDoc, RST and Pandoc [content formats](https://gohugo.io/content-management/formats/#list-of-content-formats). 
-Two ways to update: either an editor like VS Code (engineers usually use this) or the GitHub web interface (content managers often use this). Pages that can be managed by content managers are intentionally separated from what engineers may need to change.
-From the root it would be the `content` directory. For this prototype, multi-language support is enabled: `en` and `es` (English and Spanish) folders. Within that directory, it’s in the structure of the information architecture. Section 1, 2, for right now.
-[Screenshot directory of the folders]
-Here you can see the root (en) versus the sections.
-Hugo recognizes any section within the content folder. Hugo will automatically create a page for each root section that lists all the content in that section. For the Guides and Methods site, we name this list page `_index.md`.
-These high-level folders are Sections: this is a great feature in Hugo that lets you create navigation just due to the folder structure indicating portions of the site. (11ty and Jekyll do not provide this; engineers usually have to build this _index and homepage of the subsection, and how to get the title or metadata from that page.) Hugo does this via a function. Documentation here: [Content Sections | Hugo](https://gohugo.io/content-management/sections/). 
-Hugo provides variables like .Section, .IsSection, .CurrentSection, .FirstSection which are incredibly useful to create dynamic navigation systems. See how we implemented this in the [How the navigation works](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.2vy1bhab2oop) section. 
 
-Updating content from the GitHub UI 
-
-From the main GitHub repository, navigate to the `content` directory / folder, then `en` (English) folder, then the section, [then subsection if applicable], then down to the page you’re looking for.
-Click on the edit pencil in top right of the document / page content. 
-[screenshot]
-At the top of the document between the three dashes at the top of the page and about six lines down, is the front matter where we see our page options, including Title. The options are Boolean values, so turn them on or off using True or False there.
-Changing the title here will show up throughout the site even if the different types of navigation like the main navigation or side navigation: the change once, change everywhere principle that’s so useful in Hugo.
-After the front matter dashes, the actual content appears, which is all in Markdown. 
-After making changes, scroll down to the bottom to the Commit changes box. Give it a meaningful commit message to show what you’ve done. Then select Create a new branch for this commit and start a pull request, and leave your name in the branch name, but rename the end from `patch-1` to a meaningful description, using dashes rather than underscores between words. This will create a new branch after you click Propose Changes. 
-On the next screen, it will say “Open a pull request” at the top. This should contain an issue template, prepopulating the comment section with instructions about what to include (often asking for things like what was changed and why, preview URL which you may leave blank for now, or a few other items).
-Clicking Create pull request will generate a preview URL. Select who to review on the right: the current team should have a standard about who to add.
-After clicking Create pull request, you’ll see the page for the Pull request. Scroll down to make sure that all checks have passed. Click on Show all checks: you’ll see cloud.gov Pages built, saying build is complete, and for the Preview URL, click Details to see the version of the page with what you changed in its new branch. 
-Check your work, then copy the URL of that page, and go back one page to the Pull request itself, and edit your pull request (top right above your message) to add the Preview URL to the body of the pull request itself. When clicking into the Pull request tab at the top, you can then see the list of Pull requests which should now include the one you just created.
-It will be waiting for approval until someone reviews it and merges it into the main branch. At least one approving review is required, and all checks must pass (though admins may be able to bypass this —though typically shouldn’t). Only after that will it be viewable on the main site. 
-The Check process now uses GitHub actions, but in the future may decide on using CircleCI. Security, dependencies, accessibility should fall under the Checks in all Pull requests. The Preview URL won’t be generated until the last check completes, which is all part of the build. Hugo typically has seconds of build time rather than minutes.
-Make content changes. 
-Attach files by dragging and dropping, selecting or pasting them.
-Save your changes by clicking the Commit changes button. This will create a new branch for this commit to start a pull request.
-The `guides-admins` group is set as the default reviewers.
-Preview your changes using the cloud.gov Pages preview link.
-[front matter: turning on and off options. Mentioned earlier ([link here](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.l53lsebr55lq))]
-
-Reviewing pull requests
-Go to the pull request page, click on the Preview URL to review and/or switch to the Files changed tab to look at the Markdown that has changed and make sure there are no mistakes or changes you would recommend. If there are, the reviewer may make the change, the reviewer may just use a GitHub comment about what the change should be, the reviewer may Slack the originator to talk about it (or otherwise discuss), or otherwise ask the originator to make the change. If no changes are necessary, you can just click Approve and add a comment to that effect: often “LGTM” for “looks good to me.”
-After you have done a review, added your comment and clicked Approve, the next step would be to Merge that branch. 
-Each team may decide differently if they want the requester or the approver to make the changes and/or do the merging which will make that change live. That should be a governance decision and done in a standard way. We recommend the reviewer do the merging and deleting of the branch.
-In this repository, you can’t Merge without checks passing — this is a setting at the repo level.
-
-[Comment
-Submit general feedback without explicit approval.
-
-Approve
-Submit feedback and approve merging these changes.
-
-Request changes
-Submit feedback that must be addressed before merging.]
-
-Expect to see:
-[​​Changes approved
-1 approving review by reviewers with write access. 
-1 approval
-All checks have passed
-1 successful check
-This branch has no conflicts with the base branch
-Merging can be performed automatically.]
-If there’s a drop-down, the default “Create a merge commit” is what you want: just don’t click the dropdown arrow and use Merge pull request.
-The next message will default to the proposed change text: you can just leave that there and click Confirm merge.
-A successful result will show “Pull request successfully merged and closed
-You’re all set—the ‘new’ branch can be safely deleted.” and you’ll get an email confirming. 
-Delete your branch once it has been successfully merged. (part of Keeping your repository healthy) This is the responsibility of the person doing the merge. After doing that, you should see “deleted the ‘new’ branch now”
-
-Creating new pages
-Until we implement a content management system, creating new pages manually. Using the GitHub UI, navigate to section within the  `content` folder.  click `Add new`  to create a new markdown page. Add the following as front matter:
-```
----
-title: "New page"
-breadcrumb: true
-inpagenav: true
-sidenav: true
-categories: "Buy better"
-tags: [accessibility, methods]
----
-```
-We also created a  `default` archetype to make it easier for engineers to create new pages prepopulated with front matter. 
-Run the following command via the command line from root: 
-`hugo new <SECTIONNAME>/<FILENAME>.<FORMAT>`
-The above command invokes the `archetypes > default.md` template to create a new page with the `basic` content type, adds a `title` front matter variable, and sets the `title` value to a string of text from the file name. 
-For example, if we have want to create a new page called My First Page under Section1, run the following command: 
-hugo new section1/my-first-page.md
-Creating new sections
-Currently, we can only create new sections from the command line using the following command from root:
-`hugo new --kind section-bundle <SECTIONNAME>`
 
