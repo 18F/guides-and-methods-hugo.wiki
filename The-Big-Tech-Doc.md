@@ -1,3 +1,5 @@
+Do you prefer to dive right into the code instead? Please read the README for instructions to run the prototype locally.
+
 Table of contents:
 * [Background and Goals](#background-and-goals)
 * [Why Hugo?](#why-hugo)
@@ -86,43 +88,58 @@ You can create [page bundle archetypes](https://gohugo.io/content-management/arc
 * Conditional [with](https://gohugo.io/functions/with#readout) instead of `if` 
 * [Multilingual archetypes](https://discourse.gohugo.io/t/multilingual-archetypes/39542/8?u=cannandev)
 * Can you have two themes for different sections of a site? 
-* Technically, no. There has been [some discussion](https://discourse.gohugo.io/t/how-to-have-two-themes-for-different-sections-of-a-site/1948/9) around the best way to do this. You can only have one theme at a time, which is set in the site configuration. However, we accomplished the same outcome by adding section-specific layouts, which are awesome. Read how we did this in the [‘fancy’ layout template](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.q9pw52ehzaib).
+* Technically, no. There has been [some discussion](https://discourse.gohugo.io/t/how-to-have-two-themes-for-different-sections-of-a-site/1948/9) around the best way to do this. You can only have one theme at a time, which is set in the site configuration. However, we accomplished the same outcome by adding section-specific layouts, which are awesome. 
+
+Read how we did this in the [‘fancy’ layout template](#a-tour-of-the-guides-theme).
 
 ## Getting access
-Hugo repository
+
+### Hugo repository
+
 This repository is public and visible to anyone, per [18F’s open source policy](https://18f.gsa.gov/open-source-policy/). 
 To grant someone access, go to __Settings > Collaborators__ and teams. After multi-factor authentication, you’ll see the list of groups and people with access. We created the  `guide-admins` group for members with an __Admin__ role. You can also add members with more limited __Read__ and __Write__ roles.
-Pages build history and logs
+
+### Pages build history and logs
+
 The Guides and Methods Hugo site runs on [cloud.gov Pages](https://cloud.gov/pages/). To access see build history and logs, visit your Pages dashboard at `https://pages.cloud.gov/sites`. 
-Click Add site.
-Paste `https://github.com/18F/guides-and-methods-hugo` as the repository URL. 
-Select 18F as the organization.
-Click `Add repository-based site`. 
+1. Click Add site.
+1. Paste `https://github.com/18F/guides-and-methods-hugo` as the repository URL. 
+1. Select 18F as the organization.
+1. Click `Add repository-based site`. 
+
 Once the site is successfully added, you should see `18f/guides-and-methods-hugo` in your site list. Click the title to view the site build history for every branch. Build logs will only be available for 180 days after the build completes.
+
 If you need access to cloud.gov Pages, email [[pages-support@cloud.gov](mailto:pages-support@cloud.gov)](mailto:pages-support@cloud.gov). You can also ask for help in the Slack #pages-support channel or fill out the [[Pages Contact](https://federalist.18f.gov/contact/)](https://federalist.18f.gov/contact/) form. Make sure you provide your GitHub username and our repository URL.
-__[screenshot of Federalist Dashboard list of sites]__
-__[screenshot of Site build history with logs]__
-Pages site previews
+
+### Pages site previews
+
 Every branch is built by Pages with a site preview. The preview link is auto-generated within a [[pull request](https://github.com/18F/guides-and-methods-hugo/pull/29)](https://github.com/18F/guides-and-methods-hugo/pull/29), also known as a PR. At the bottom of a PR, click on _Show all checks > pages/build > Details_. Note that previews are only available after a complete build, which is super fast with Hugo.
 Share these URLs when you’re asking for feedback or approval on a change. It’s good practice to include the site preview link in your PR. Your reviewer does not need a GitHub account to view a preview link.
 __[screenshot of How to get a Federalist preview URL]__
 You can also find links to site previews under each branch name after logging into Pages.
-Analytics
+
+### Analytics
+
 Since the prototype is not live, Google Analytics was not implemented. 
 To access analytics for the existing Guides using the Digital Analytics Program (DAP) dashboard, visit https://analytics.usa.gov/general-services-administration/data/. You’ll have to download the csv or json file and manually search for 18f.gov domains.
 For targeted data with real-time reports, visit the [Google Analytics dashboard](https://analytics.google.com/). Ask [Julie Strothman - QUEACG](mailto:julie.strothman@gsa.gov) to add you to the _18F Analytics Account_. You’ll find views for each Guide under the _Microsites (Pages)_ property.
 Read more about [How analytics work for the Guides doc](https://docs.google.com/document/d/1A4bOjm4fNF40JYt2dvkvyAUl2XsE6fYC5_6ajxvoq_s/edit). 
 Watch a [walkthrough of analytics recording](https://drive.google.com/file/d/1EWOMJXockNhZa3kJI8pzVfwa-iR62U4Q/view?usp=share_link).
-Search.gov results
+
+### Search.gov results
+
 Since the prototype is not live, Search.gov was not implemented, but should be before it launches. 
 To access search.gov results for the existing Guides, email [[search@gsa.gov](mailto:search@gsa.gov)](mailto:search@gsa.gov) with the URL of sites you’d like to review.  Once you have access, log into https://search.usa.gov/ and select a site. You can generate reports based on queries, clicks, and referrals.
-Touchpoints
+
+### Touchpoints
+
 Currently, only the existing Methods site uses [[Touchpoints](https://touchpoints.app.cloud.gov/touchpoints/d028f982/submit)](https://touchpoints.app.cloud.gov/touchpoints/d028f982/submit). 
+
 To access the Touchpoints form and results, please contact [Julie Strothman - QUEACG](mailto:julie.strothman@gsa.gov), [Anne Petersen - QUEACA](mailto:anne.petersen@gsa.gov), or [Melissa Braxton - QUEACI](mailto:melissa.braxton@gsa.gov).
 Once you get access to Touchpoints, you must log in once every 90 days or your account will be deactivated, requiring you to email Touchpoints staff for reactivation. These deactivations happen at the end of each month.
-Running the prototype locally
-See repository README.md 
-Keeping the repository healthy 
+
+## Keeping the repository healthy 
+
 Dependencies
 As a site administrator, you should receive email notifications for Dependabot alerts. Dependabot will create a new branch and a pull request but you have to merge it into the `main` branch.
 Regularly merging in dependabot updates not only keeps you up to date with dependencies and security. This activity prevents your repository from being [auto-archived](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.dj8vr8nspcer) or “frozen”. Plus, having outstanding pull requests is just a bad look since these are public repositories. 
@@ -169,6 +186,7 @@ You can run the following commands for more details
 Hugo also offers configuration options to improve performance. Link.
 
 ## A tour of the Guides theme
+
 Components: themes/guides/layouts/partials, themes/guides/layouts/partials/uswds
 Layouts: themes/guides/layouts
 USWDS updates
