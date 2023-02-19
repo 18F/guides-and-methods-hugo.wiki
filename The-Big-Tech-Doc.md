@@ -1,4 +1,5 @@
-This is an outline of the technical sections:
+Table of contents:
+* Background and Goals
 * Why Hugo?
 * Getting access
 * ADRs
@@ -12,82 +13,67 @@ This is an outline of the technical sections:
 * Roadmap to production
 * CMS Research
 
-# Getting Access
+## Background and Goals
+This document is for engineers new to the Guides and Methods Team. It also benefits anyone that wants to learn about [Hugo](https://gohugo.io/) as a static site generator, why it’s a good option for our partners, and best practices for building software for content editors.
 
-## Repository Access
-All  of the repositories are public, so you can access each one by going to the GitHub link listed in the [18F guides index 🔐 ](https://docs.google.com/spreadsheets/u/0/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit). (?Double check if you need a GitHub account to see files and PRs. If so, add those instructions.) 
-To make changes to content or code (known as “write access”), ask…should this be Claire or Anne? Or both?
-Preview links
-If you’re asked to review a change (also known as a “pull request” or a “PR”), visit the Federalist Preview link to see the proposed changes. At the bottom of a PR, click on View details > federalist/build > Details. Also, share these URLs when you’re asking for feedback or approval on a change. You do not need a GitHub account to view a preview link.
+If you prefer to just get started and explore on your own, follow the repository [README](https://github.com/18F/guides-and-methods-hugo/blob/main/README.md#18f-guides-and-methods-hugo-prototype) for local development instructions.
+At the time of this writing, there are 10 guides in 10 separate repositories. The Guides and Methods team created a prototype to demonstrate how to centralize the guides into [one repository](https://github.com/18F/guides-and-methods-hugo) while improving performance and maintenance.
 
-## Federalist preview URL
+Following the 18F model, we used this opportunity to address the content across the guides. This prototype demonstrates how a new, centralized information architecture could be implemented.
 
-## Local development
-Existing sites
-See each repository’s README.md to get started locally. Minimum system requirements are Ruby, Bundler, and Node Package Manager (NPM).
-Hugo prototype
-See repository README.md 
-Federalist build history and logs
-Request to be added to the federalist-users group. You can ask in the #federalist-support channel in Slack or fill out the [Contact | Federalist](https://federalist.18f.gov/contact/) form. 
-Accept the Federalist invitation. You should receive it by email. Or go to: https://github.com/orgs/federalist-users/invitation.
-Log into your FederalistApp dashboard at https://federalistapp.18f.gov/sites. Click the Add site button and enter the guide’s repository url.
-Once added, you should see the repository in your list of managed sites.
-Now, you’ll have access to the Federalist build logs and preview urls.
+We had a lot of technical hypotheses, which this prototype can continue to test:
+[Airtable](https://airtable.com/app6Ftwww4doq3IRV/tblfIncQxoyDUDv3L/viwqXfcV1b8bk5h3H?blocks=hide) of hypotheses with the Technical label. 
+[Full list](https://docs.google.com/document/d/1oreCEEB1gXBMJuUi751ow_--tRHXq_6raqv3qlSGOdY/edit?usp=share_link) of architectural hypotheses.
+For a list of the existing Guides and their GitHub repositories, see the [18F guides index](https://docs.google.com/spreadsheets/u/0/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit) (18F Only 🔒)
 
-Federalist Dashboard list of sites
-Site build history with logs
+## Why Hugo?
+The Guides and Methods team needed a JAMstack git-based framework that can run on cloud.gov Pages to replace Jekyll. It has to be easy to learn, fast for prototyping, easy for vendor developers to pick up and manage in sandboxes and in production. We identified common developer tasks and examined how quickly and easily different frameworks allowed us to implement them. Hugo stood out by having excellent documentation and many pre-built (out-of-the-box) functions to perform these tasks. See [Benefits](#).
 
+A collection of Technical Requirements for the Guides & Methods: [Technical Requirements](https://docs.google.com/document/u/0/d/1rIQa1qG1FgXIUJ8y9QBpSOnjYJO6F_gxjOFFiEDm6AI/edit)
 
-## Analytics
-[How analytics work for the Guides doc](https://docs.google.com/document/d/1A4bOjm4fNF40JYt2dvkvyAUl2XsE6fYC5_6ajxvoq_s/edit). [Recording here](https://drive.google.com/file/d/1EWOMJXockNhZa3kJI8pzVfwa-iR62U4Q/view?usp=share_link).
-DAP
-GA4
-Search.gov Results
-Email ___ for access. Once you have access, log in and look up the name of the site.
-## Touchpoints
+A presentation on the decision process: [Engineering Huddle - Replacing Jekyll for our Guides & MethodsEngineering Huddle - Replacing Jekyll for our Guides & Methods](https://docs.google.com/presentation/u/0/d/1Adqp63pKuT_qHhkIqMtHqDNKDiLodfL0tFEk76RY-0I/edit)
 
-## Migrating to cloud.gov Pages
-Organization, Managers and Users
-If you’re an organization manager, you can add users and assign them roles of manager or user. You’ll need their id (for example, mine is 902). 
-Sandbox Environment
-Sandbox is an org – used under my github account, not under 18F repo
-Update webhooks
-Go to Settings > webhooks
-Click Add webhook
-Enter Payload URL: https://pages.cloud.gov/webhook/github
-Select application/json as the Content Type
-Cloud.gov Pages team will provide you with Secret
-Keep the rest of default settings and click Add webhook to save changes.
-If successfully added, you’ll notice a check icon in front of the webhook with the label “Last delivery was successful.”
+## Benefits
 
-Successful webhook addition
+**You don’t have to know Go.** Although Hugo is written in the [Go](https://golang.org/) programming language to support multiple platforms, you don’t have to be a Go developer. You don’t even have to install Go. Just grab a precompiled binary from [Hugo’s Releases](https://github.com/gohugoio/hugo/releases) page. [Explain how this works on Pages]
 
-Manage webhook settings
-Branch protection
-Settings > Branches
-Apply to main branch. Branch protection rules > Require branches to be up to date before merging: pages/build
-Once this settings is updated, you’ll the the build status under “View all checks”
+**Git-based.** Independent of Git version control provider (GitHub, which is low FISMA, GitLab which is moderate FISMA)
 
-## Notifications
-Manage your notification from your Pages dashboard.
-Keeping your repository healthy 
-Not just about the latest versions of dependencies, helps keep your site safe with the latest security updates. Dependabot alerts, you should receive email notifications. Dependabot will create a new branch and a pull request but you have to merge it into the main branch.
-Regularly merging in dependabot updates prevents your repo from being “frozen”. Also, having outstanding pull requests is just a bad look. These are public repositories.
-Make sure you enable branch protection and apply the following to your `main` branch: 
-Minimum setup
-Require a pull request before merging
-Require approvals (at least one)
-Require status checks to pass before merging
-Security – security/snyk (TTS) 
-Accessibility – ??? (pa11y)
-Build deployment – pages/build (cloud.gov) 
-If you don’t feel comfortable doing this yourself, submit a #help-wanted ticket via slack.
+**Easy to follow documentation.** I installed Go locally on a Mac with [Homebrew](https://gohugo.com.cn/getting-started/installing/#homebrew-macos), following Hugo’s Getting Started guide. Within minutes I had a working local site. It took me __ days from initially poking around the documentation to having a fully fledged prototype. See snapshots of my progress in the [GitHub repository](https://github.com/18F/guides-and-methods-hugo/commits/main).
 
-# Architectural Decision records
-Guides Team - Using Architectural Decision Records (ADR)	
-Workflow for new records 
-Add here as status Proposed https://github.com/18F/guides-and-methods-hugo/tree/main/doc/adr 
-Review in team cowork or other ceremony.
-One other person changes Status to approved and removes ‘proposed’ tag
-Prevent auto-archiver
-Add the topic `maintained` to a repo to prevent the repository from auto-archiving it.
+**Standardized functions** to create new content using [archetypes](https://gohugo.io/content-management/archetypes/). 
+Archetypes are content template files in the archetypes directory that contain preconfigured front matter and even content disposition for the Guides and Methods content types. These are used when you run the `hugo new` command. See how we implemented archetypes in [Creating new pages](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.1knkjpbo6gm1) and [Creating new sections](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.hmmhdl4evyt6). 
+Having archetypes allows us to potentially connect these functions to  content management system actions.
+
+**Live reload by default** allows us to make the changes to the site configuration, (or any other file in the Guides and Methods site) while the Hugo server is running, and instantly see changes in the browser.
+This means we don’t have to stop/start the server to pick up config changes. You’ll see the log message `Change of config file detected, rebuilding site`. 
+You might have to hard reload your browser cache once in a while.
+
+**Git submodule support.** Use these to add [themes](https://themes.gohugo.io/) without worrying about maintaining them. Updating the theme is as simple as running a git command, instead of manually updating files.
+
+**Template partials** can be used for USWDS components. This allows us to update USWDS HTML separately.
+
+**Simple multi language support.** Jekyll notoriously made multi language support hard and had no out of the box options. Various plugins had to be installed and not all of them were maintained. Hugo offers not only makes setting up multi language easy on Guides and Methods, it handles URL permalinks and redirects flawlessly and has options to spin up servers per language. Since all URLs are generated from the root, the English home page .Permalink is set to https://example.com/, not [https://example.com/en](https://example.com/). If a file has no language code, it will be assigned the default language of English.
+
+**Page resource handling** allows images, pdfs, and other documents, can have page-relative URLs and their own metadata.
+Page resources are only accessible from page bundles, the directories with index.md or _index.md files at their root. Page resources are only available to the page with which they are bundled.
+You can create [page bundle archetypes](https://gohugo.io/content-management/archetypes/#directory-based-archetypes), which is a superb feature! It allows us to create entire sections with default content just by running a script. Imagine adding an entirely new guide with preloaded content, pages, and navigation just by running a one-line script. Not only is this a time saver for engineers, but this script can be tied to a content management system action. Potentially, a product owner could start a new guide with no engineering work. Read about [Creating new sections](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.hmmhdl4evyt6) to learn how we implemented this.
+
+**Dynamic menus.** Hugo makes no assumptions about how your rendered HTML will be structured. Instead, it provides all of the functions you will need to be able to build your menu however you want.
+
+**Section page templates** are a HUGE asset. They allow us to create custom  layouts for a specific section. Just by giving the custom layout the same name as a section, Hugo automatically recognizes it and will apply the customized template layouts instead of the parent theme layouts. This is a powerful tool to create a section that has a different “look and feel” but maintains the same infrastructure behind the scenes. See the [“fancy theme”](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#heading=h.q9pw52ehzaib) description to see how we implemented this. 
+
+**Blocks** allow you to override parts of the base template (for example, a footer) in other templates. This feature makes templates more powerful and layouts more modular. 
+[
+**Goldmark](https://github.com/yuin/goldmark/) **is the default Markdown parser as of Hugo 0.60. Hugo creator Bjørn Erik Pedersen (also known as [@bep](https://github.com/bep)) [says](https://github.com/gohugoio/hugo/blob/master/docs/content/en/getting-started/configuration-markup.md#goldmark) it’s “fast, it’s CommonMark compliant and it’s very flexible.”
+
+**Cached partials** for header and footer [Partial Templates | Hugo](https://gohugo.io/templates/partials/#cached-partials) 
+
+**Google Analytics.** Provide your tracking ID in your configuration file. Also [Internal Templates | Hugo](https://gohugo.io/templates/internal#configure-google-analytics) 
+
+**Fingerprinting** for any asset. The default hash function is sha256. Other available functions are sha384 (from Hugo 0.55), sha512 and md5. 
+
+**Other cool benefits**
+
+* Image minification and resizing
+* Simple sitemap generation
