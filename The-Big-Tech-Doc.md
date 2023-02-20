@@ -190,17 +190,20 @@ pa11y-ci -s http://localhost:1313/en/sitemap.xml --sitemap-find "//localhost:[PO
 
 ## A tour of the Guides theme
 
-Components: themes/guides/layouts/partials, themes/guides/layouts/partials/uswds
-Layouts: themes/guides/layouts
-USWDS updates
-The prototype uses USWDS v 3.?
-Types of layouts
-homepage 
-list 
-basic 
-fancy 
-sitemap
-Page options (also known as front matter): formats and defaults
+**Components:** `themes/guides/layouts/partials, themes/guides/layouts/partials/uswds`
+**Layouts:** `themes/guides/layouts`
+
+### Types of layouts
+
+* homepage 
+* list 
+* basic 
+* fancy 
+* sitemap
+
+### Page options (also known as front matter): formats and defaults
+
+```
 Link title: string
 Hero: false
 Breadcrumb: true
@@ -217,16 +220,23 @@ Is translated: false
 Previous page: Page With Code
 Next page: In-Page Navigation Page
 Tags: accessibility methods
-Summary: 
-Components
-You can find custom and USWDS components in the > > > directory. We separated custom components from USWDS components intentionally. They are named just as they are in USWDS documentation. Since there is yet no push/pull mechanism for updating HTML from USWDS, this practice allows us to keep our HTML clean and reuse components.
-Example: identifier.html
-How the navigation works
+Summary: string
+```
+### Components
+
+We separated custom components from USWDS components intentionally. They are named just as they are in USWDS documentation. Since there is yet no push/pull mechanism for updating HTML from USWDS, this practice allows us to keep our HTML clean and reuse components.
+Example: `identifier.html`
+
+### How the navigation works
+
 [Menus | Hugo](https://gohugo.io/content-management/menus/)  - here’s how navigation works in Hugo in more detail.
-In general, Hugo will generate certain lists based on the type of page you’re creating: the first page in a section will list all the pages within that section, which is powerful. Hugo’s menu creation abstracts relationships between content no matter what that content is. Independent of the type of content that you have, Hugo has functions to recursively examine that content and generate things like the page title, URL, author, front matter, and metadata from the content there. 
-Hugo has menu templates, or you can create your own. For a breadcrumb template — what we call side navigation is a list of sections and the pages within them (recursive). If you want to create your own, Hugo has functions to do so.
-For the Guides + Methods, we use a combination of menu templates and custom menus. You can find those under themes -> guides -> layouts -> partials and themes -> guides -> layouts -> partials -> uswds
-A common engineering task is displaying as a list all page titles of nested directories of a current section. Jekyll and 11ty don't have functions to do that. [Show example of how this was done on other sites]. Hugo does.
+
+In general, Hugo will generate certain lists based on the type of page you’re creating: the first page in a section will list all the pages within that section, which is powerful. Hugo’s menu creation abstracts relationships between content no matter what that content is. 
+
+Independent of the type of content that you have, Hugo has functions to recursively examine that content and generate things like the page title, URL, author, front matter, and metadata from the content there. 
+
+Hugo has menu templates, or you can create your own. 
+
 
 
 
