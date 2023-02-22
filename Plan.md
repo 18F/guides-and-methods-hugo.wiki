@@ -86,4 +86,7 @@ see [Research 3 - Debt and Opportunities](https://github.com/18F/guides-and-meth
 
 ## Smaller items that could be split out
 
-* Content audit of any individual guide, building on Branding / Inconsistencies / Notes columns in the [internal guides index](https://docs.google.com/spreadsheets/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit#gid=0)
+* Content audit of any individual guide, building on Branding / Inconsistencies / Notes columns in the [internal guides index](https://docs.google.com/spreadsheets/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit#gid=0) (GSA-only)
+* Finishing the [Big Tech doc](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#): there may still be portions that are stubbed out but not fully written
+* Getting the [Big Tech doc](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#) into this wiki; consider integrating appropriate pieces with the [Guide to supporting 18F guides](https://github.com/18F/guides-and-methods-hugo/wiki/Guide-to-supporting-18F-guides), possibly using [this IA guide](https://docs.google.com/spreadsheets/d/1zP9s1rqDLjaY_G6I8iUnW-s99EKAaRSJeBBhimWaPtk/edit?usp=sharing)
+* changing all "18F- or GSA-only" flags to the standardized lock icon used elsewhere in the guides
