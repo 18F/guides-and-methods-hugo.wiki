@@ -86,4 +86,4 @@ see [Research 3 - Debt and Opportunities](https://github.com/18F/guides-and-meth
 
 ## Smaller items that could be split out
 
-* 
+* Content audit of any individual guide, building on Branding / Inconsistencies / Notes columns in the [internal guides index](https://docs.google.com/spreadsheets/d/1qANYlQOgwwjuut4OofNE761Z6SKKYC8TJyYrwD5P6hU/edit#gid=0)
