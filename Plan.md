@@ -83,7 +83,7 @@ The diagrams above are from [this Mural (18F only 🔒)](https://app.mural.co/t/
 see [Research 3 - Debt and Opportunities](https://github.com/18F/guides-and-methods-hugo/wiki/Research-3---Debt-and-opportunities)
 
 ### Technical
-make further progress on the  (GSA only :lock:)
+make further progress on the [Big Tech doc](https://docs.google.com/document/d/1FZLIN7kgF69Mp_cpr2aEz1wsE2YtphJbPw9G2UJLU04/edit#) (GSA only :lock:)
 
 #### Staffing and role dependencies
 [Road to production options doc](https://docs.google.com/document/d/1CBZAw8FpzPO5Uq6uLtLnJhk-hvQ5O22_Kub_wi6W3l4/edit#heading=h.xmpeqgcofbme) (GSA Only 🔒)
